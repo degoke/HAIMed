@@ -1,0 +1,26 @@
+dataset_id: "haimed-text"
+dataset_version: "0.1.0"
+status: "frozen"
+frozen_at: "2026-07-25"
+
+contents:
+  training_sources:
+    - "medmcqa"
+    - "pubmedqa_expert"
+
+  validation_sources:
+    - "pubmedqa_expert"
+
+  test_sources:
+    - "pubmedqa_expert"
+
+randomness:
+  medmcqa_selection_seed: 20260725
+  pubmedqa_split_seed: 20260725
+  mixture_shuffle_seed: 20260725
+
+restrictions:
+  - "Do not modify these manifests in place."
+  - "Create version 0.1.1 if an error must be corrected."
+  - "Do not add MedQA or AfriMed-QA to training."
+  - "Review release permissions before publishing data or model weights."

@@ -1,0 +1,13 @@
+## Licence
+
+HAIMed's original source code and documentation are licensed under the
+Apache License 2.0.
+
+This licence applies only to original material contained in this
+repository. It does not grant rights to third-party datasets,
+pretrained models, model weights, or restricted medical data.
+
+Each external resource remains subject to its original licence, terms
+of use, and access agreement. In particular, some medical datasets
+used by HAIMed permit only non-commercial research and prohibit
+redistribution.

@@ -1,0 +1,112 @@
+schema_version: "1.0.0"
+
+dataset:
+  dataset_id: "ct_rate"
+  repository: "ibrahimhamamci/CT-RATE"
+  revision: "deeca4d89e9f978d4d1bccd88a55071ddbb146bb"
+
+  access: "gated"
+  contains_real_patients: true
+  deidentified: true
+
+  licence: "CC-BY-NC-SA-4.0"
+  allowed_for_training: true
+  allowed_for_commercial_use: false
+  allowed_for_redistribution: false
+
+volume_sources:
+  train:
+    repository_root: "dataset/train_fixed"
+
+  valid:
+    repository_root: "dataset/valid_fixed"
+
+selection:
+  seed: 20260725
+
+  target_studies:
+    train: 14
+    validation: 4
+    test: 6
+
+  conditions:
+    pleural_effusion:
+      source_column: "Pleural effusion"
+
+    lung_nodule:
+      source_column: "Lung nodule"
+
+    cardiomegaly:
+      source_column: Cardiomegaly
+
+  identifiers:
+    volume_id_column: VolumeName
+
+  reconstruction:
+    preferred_id: 1
+    fallback: "lowest_numeric_id"
+
+  label_values:
+    positive:
+      - 1
+      - 1.0
+      - true
+      - "1"
+      - "1.0"
+      - "true"
+      - "yes"
+      - "present"
+      - "positive"
+
+    negative:
+      - 0
+      - 0.0
+      - false
+      - "0"
+      - "0.0"
+      - "false"
+      - "no"
+      - "absent"
+      - "negative"
+
+preprocessing:
+  pipeline_version: "ct-rate-slices-v0.1"
+
+  orientation: "RAS+"
+
+  number_of_slices: 16
+
+  output_size:
+    width: 448
+    height: 448
+
+  windows:
+    broad:
+      centre: 0
+      width: 2000
+
+    soft_tissue:
+      centre: 40
+      width: 400
+
+    lung:
+      centre: -600
+      width: 1500
+
+  rgb_channels:
+    red: "broad"
+    green: "soft_tissue"
+    blue: "lung"
+
+  output_format: "PNG"
+  resize_interpolation: "bilinear"
+
+quality_control:
+  require_three_dimensions: true
+  minimum_axial_slices: 16
+  require_finite_values: true
+  reject_constant_volumes: true
+
+labels:
+  train_file: "dataset/multi_abnormality_labels/train_predicted_labels.csv"
+  valid_file: "dataset/multi_abnormality_labels/valid_predicted_labels.csv"

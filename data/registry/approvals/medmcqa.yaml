@@ -1,0 +1,35 @@
+dataset_id: "medmcqa"
+reviewed_at: "2026-07-25"
+review_status: "approved_with_conditions"
+
+evidence:
+  - type: "canonical_repository"
+    url: "https://github.com/medmcqa/medmcqa"
+
+  - type: "licence"
+    url: "https://github.com/medmcqa/medmcqa/blob/main/LICENSE.md"
+    identifier: "MIT"
+
+  - type: "dataset_mirror"
+    url: "https://huggingface.co/datasets/openlifescienceai/medmcqa"
+
+decisions:
+  download: "allowed"
+  research_use: "allowed"
+  model_training: "allowed"
+  commercial_use: "needs_final_release_review"
+  redistribute_raw: "do_not_redistribute_in_this_project"
+  redistribute_processed: "needs_final_release_review"
+  release_adapter: "needs_final_release_review"
+  release_merged_weights: "needs_final_release_review"
+
+required_actions:
+  - "Pin the exact Hugging Face repository revision."
+  - "Preserve the original dataset identifier for every example."
+  - "Include the MedMCQA citation in the dataset card."
+  - "Include the licence notice in any permitted redistribution."
+  - "Do not copy official evaluation examples into training."
+
+notes:
+  - "This is a project-level review, not formal legal advice."
+  - "Model-release permissions will be reviewed again before publication."

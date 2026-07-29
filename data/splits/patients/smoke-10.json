@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "strategy": "sha256_patient_id",
+  "seed": "haimed-patient-split-v1",
+  "percentages": {
+    "train": 80,
+    "validation": 10,
+    "test": 10
+  },
+  "counts": {
+    "train": 10,
+    "validation": 0,
+    "test": 0
+  },
+  "patients": [
+    {
+      "patient_id": "144ccb29-97a7-dd87-6111-51738dfefd27",
+      "split": "train",
+      "context_path": "data/processed/fhir/contexts/smoke-10/144ccb29-97a7-dd87-6111-51738dfefd27.json"
+    },
+    {
+      "patient_id": "2ffe4a3c-06cc-7c09-2e3e-c30e4b540b71",
+      "split": "train",
+      "context_path": "data/processed/fhir/contexts/smoke-10/2ffe4a3c-06cc-7c09-2e3e-c30e4b540b71.json"
+    },
+    {
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "context_path": "data/processed/fhir/contexts/smoke-10/41586219-2737-4c29-1b06-2d724219f625.json"
+    },
+    {
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "context_path": "data/processed/fhir/contexts/smoke-10/54e80282-d020-53c2-0c93-5236ded9b8f7.json"
+    },
+    {
+      "patient_id": "57a728f0-a01a-dee1-0e36-250ee67fe395",
+      "split": "train",
+      "context_path": "data/processed/fhir/contexts/smoke-10/57a728f0-a01a-dee1-0e36-250ee67fe395.json"
+    },
+    {
+      "patient_id": "7583a1a7-0461-16e0-646e-0e784d262958",
+      "split": "train",
+      "context_path": "data/processed/fhir/contexts/smoke-10/7583a1a7-0461-16e0-646e-0e784d262958.json"
+    },
+    {
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "context_path": "data/processed/fhir/contexts/smoke-10/b008c6f9-257f-ee87-e0d6-63d8f2584b75.json"
+    },
+    {
+      "patient_id": "bb5d7c01-8524-755e-5f92-020bbe5f6e08",
+      "split": "train",
+      "context_path": "data/processed/fhir/contexts/smoke-10/bb5d7c01-8524-755e-5f92-020bbe5f6e08.json"
+    },
+    {
+      "patient_id": "dcd5127a-6385-0c83-9481-01e12ac04e1a",
+      "split": "train",
+      "context_path": "data/processed/fhir/contexts/smoke-10/dcd5127a-6385-0c83-9481-01e12ac04e1a.json"
+    },
+    {
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "context_path": "data/processed/fhir/contexts/smoke-10/f54bb3f5-96f3-57aa-5598-62fffa7d83ed.json"
+    }
+  ]
+}

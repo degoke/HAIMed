@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Synthetic laboratory report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "report_id",
+    "patient",
+    "collection_time",
+    "tests",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "report_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "patient": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "identifier"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "identifier": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "specimen": {
+      "type": ["string", "null"]
+    },
+    "collection_time": {
+      "type": ["string", "null"]
+    },
+    "tests": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "code",
+          "system",
+          "value",
+          "unit",
+          "reference_low",
+          "reference_high",
+          "flag",
+          "source_observation_id"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "code": {
+            "type": ["string", "null"]
+          },
+          "system": {
+            "type": ["string", "null"]
+          },
+          "value": {
+            "type": "number"
+          },
+          "unit": {
+            "type": ["string", "null"]
+          },
+          "reference_low": {
+            "type": ["number", "null"]
+          },
+          "reference_high": {
+            "type": ["number", "null"]
+          },
+          "flag": {
+            "enum": ["low", "normal", "high", "unknown"]
+          },
+          "source_observation_id": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object"
+    }
+  }
+}

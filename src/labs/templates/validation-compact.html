@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <style>
+            @page {
+                size: A4;
+                margin: 18mm;
+            }
+
+            body {
+                color: #111;
+                font-family: Arial, sans-serif;
+                font-size: 10px;
+            }
+
+            header {
+                border-bottom: 1px solid #333;
+                margin-bottom: 12px;
+                padding-bottom: 8px;
+            }
+
+            h1 {
+                font-size: 16px;
+                margin: 0;
+            }
+
+            .lab-address {
+                color: #555;
+                font-size: 9px;
+                margin-top: 2px;
+            }
+
+            .patient-row {
+                align-items: center;
+                display: flex;
+                gap: 24px;
+                margin-bottom: 14px;
+            }
+
+            .patient-row .field {
+                display: flex;
+                gap: 4px;
+            }
+
+            .label {
+                color: #555;
+                font-size: 9px;
+                text-transform: uppercase;
+            }
+
+            .value {
+                font-weight: 600;
+                font-size: 10px;
+            }
+
+            table {
+                border-collapse: collapse;
+                width: 100%;
+            }
+
+            th {
+                border-bottom: 2px solid #111;
+                border-top: 1px solid #111;
+                color: #111;
+                font-size: 9px;
+                padding: 5px 6px;
+                text-align: left;
+                text-transform: uppercase;
+            }
+
+            th:nth-child(1) { width: 35%; }
+            th:nth-child(2) { width: 15%; }
+            th:nth-child(3) { width: 10%; }
+            th:nth-child(4) { width: 28%; }
+            th:nth-child(5) { width: 12%; }
+
+            td {
+                border-bottom: 1px solid #ddd;
+                font-size: 10px;
+                padding: 4px 6px;
+            }
+
+            footer {
+                color: #666;
+                font-size: 7px;
+                margin-top: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>{{ laboratory.name }}</h1>
+            <div class="lab-address">{{ laboratory.address }}</div>
+        </header>
+
+        <section class="patient-row">
+            <div class="field">
+                <span class="label">Patient:</span>
+                <span class="value">{{ report.patient.name }}</span>
+            </div>
+
+            <div class="field">
+                <span class="label">Patient ID:</span>
+                <span class="value">{{ display_patient_id }}</span>
+            </div>
+
+            <div class="field">
+                <span class="label">Report ID:</span>
+                <span class="value">{{ report.report_id }}</span>
+            </div>
+
+            <div class="field">
+                <span class="label">Collection:</span>
+                <span class="value">{{ display_collection_time }}</span>
+            </div>
+
+            <div class="field">
+                <span class="label">Specimen:</span>
+                <span class="value">{{ report.specimen or "Not stated" }}</span>
+            </div>
+        </section>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Test</th>
+                    <th>Result</th>
+                    <th>Unit</th>
+                    <th>Reference range</th>
+                    <th>Flag</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for test in tests %}
+                <tr>
+                    <td>{{ test.name }}</td>
+                    <td>{{ test.value }}</td>
+                    <td>{{ test.unit or "" }}</td>
+                    <td>{{ test.display_range }}</td>
+                    <td>{{ test.flag }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+
+        <footer>
+            This is a fictional laboratory report generated from synthetic data.
+            It does not represent a real patient or laboratory.
+        </footer>
+    </body>
+</html>

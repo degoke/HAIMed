@@ -1,0 +1,221 @@
+registry_version: "1.0.0"
+last_updated: "2026-07-25"
+
+sources:
+  - dataset_id: "medmcqa"
+    name: "MedMCQA"
+    provider: "MedMCQA"
+    description: "Medical entrance-examination multiple-choice questions."
+
+    locations:
+      canonical_url: "https://github.com/medmcqa/medmcqa"
+      dataset_url: "https://huggingface.co/datasets/openlifescienceai/medmcqa"
+      huggingface_repository: "openlifescienceai/medmcqa"
+
+    version:
+      requested_revision: "main"
+      resolved_revision: 91c6572c454088bf71b679ad90aa8dffcd0d5868
+      downloaded_at: null
+      snapshot_file: null
+
+    licence:
+      identifier: "MIT"
+      authoritative_url: "https://github.com/medmcqa/medmcqa/blob/main/LICENSE.md"
+      local_copy: "data/registry/licences/medmcqa-MIT.txt"
+      verified: false
+      verified_at: null
+
+    access:
+      level: "open"
+      credentialing_required: false
+      agreement_required: false
+
+    permissions:
+      research_use: "allowed"
+      model_training: "allowed"
+      commercial_use: "unclear"
+      redistribute_raw: "prohibited_for_this_project"
+      redistribute_processed: "unclear"
+      release_adapter: "unclear"
+      release_merged_weights: "unclear"
+
+    privacy:
+      classification: "non_patient"
+      contains_real_patients: false
+      contains_clinical_records: false
+      contains_identifiers: false
+
+    planned_use:
+      tasks:
+        - "medical_mcq"
+      role: "training_and_internal_validation"
+      maximum_examples: 5000
+
+    review:
+      status: "approved_with_restrictions"
+      reviewer: "project_owner"
+      reviewed_at: "2026-07-25"
+      notes: "Approved for local research training. Reassess redistribution and model release before publication."
+
+  - dataset_id: "pubmedqa"
+    name: "PubMedQA"
+    provider: "PubMedQA authors"
+    description: "Biomedical research questions paired with abstract evidence."
+
+    locations:
+      canonical_url: "https://pubmedqa.github.io/"
+      dataset_url: "https://huggingface.co/datasets/qiaojin/PubMedQA"
+      huggingface_repository: "qiaojin/PubMedQA"
+
+    version:
+      requested_revision: "main"
+      resolved_revision: 9001f2853fb87cab8d220904e0de81ac6973b318
+      downloaded_at: null
+      snapshot_file: null
+
+    licence:
+      identifier: "MIT"
+      authoritative_url: "https://huggingface.co/datasets/qiaojin/PubMedQA"
+      local_copy: "data/registry/licences/pubmedqa-MIT.txt"
+      verified: false
+      verified_at: null
+
+    access:
+      level: "open"
+      credentialing_required: false
+      agreement_required: false
+
+    permissions:
+      research_use: "review_required"
+      model_training: "review_required"
+      commercial_use: "review_required"
+      redistribute_raw: "review_required"
+      redistribute_processed: "review_required"
+      release_adapter: "review_required"
+      release_merged_weights: "review_required"
+
+    privacy:
+      classification: "public_biomedical_text"
+      contains_real_patients: false
+      contains_clinical_records: false
+      contains_identifiers: false
+
+    planned_use:
+      tasks:
+        - "evidence_qa"
+      role: "training_validation_and_testing"
+      maximum_examples: 3000
+
+    review:
+      status: "pending"
+      reviewer: null
+      reviewed_at: null
+      notes: null
+
+  - dataset_id: "medqa"
+    name: "MedQA"
+    provider: "MedQA authors"
+    description: "Medical multiple-choice benchmark."
+
+    planned_use:
+      tasks:
+        - "medical_mcq"
+      role: "external_evaluation_only"
+      maximum_examples: null
+
+    review:
+      status: "pending"
+      reviewer: null
+      reviewed_at: null
+      notes: "Do not add to training data."
+
+  - dataset_id: "afrimedqa"
+    name: "AfriMed-QA"
+    provider: "AfriMed-QA contributors"
+    description: "Pan-African medical question-answering benchmark."
+
+    licence:
+      identifier: "CC-BY-NC-SA-4.0"
+      verified: false
+
+    planned_use:
+      tasks:
+        - "medical_mcq"
+        - "medical_open_qa"
+      role: "external_evaluation_only"
+      maximum_examples: null
+
+    review:
+      status: "pending"
+      reviewer: null
+      reviewed_at: null
+      notes: "Keep outside the training mixture."
+
+  - dataset_id: "synthea"
+    name: "Synthea"
+    provider: "The MITRE Corporation"
+    description: "Synthetic patient population generator."
+
+    locations:
+      canonical_url: "https://github.com/synthetichealth/synthea"
+      repository: "synthetichealth/synthea"
+
+    version:
+      release: "v4.0.0"
+      release_commit: "0185c09"
+      distribution: "synthea-with-dependencies.jar"
+      jar_sha256: "ed43c20ad40ba5c3bc724503a5af032715fe3c491620b766148e7c2361e6ecc1"
+      configuration_file: "configs/synthea/haimed.properties"
+      configuration_sha256: "9d3de87af86bb6077c8cc523062582d5eac5d8c27636ef0116ba4e15700898b5"
+
+    licence:
+      identifier: "Apache-2.0"
+      authoritative_url: "https://github.com/synthetichealth/synthea/blob/master/LICENSE"
+      verified: true
+      verified_at: "2026-07-26"
+
+    access:
+      level: "open"
+      credentialing_required: false
+      agreement_required: false
+
+    permissions:
+      research_use: "allowed"
+      model_training: "allowed"
+      commercial_use: "allowed_subject_to_licence"
+      redistribute_raw: "allowed_subject_to_licence"
+      redistribute_processed: "allowed_subject_to_licence"
+      release_adapter: "allowed_subject_to_complete_model_review"
+      release_merged_weights: "allowed_subject_to_complete_model_review"
+
+    privacy:
+      classification: "synthetic"
+      contains_real_patients: false
+      contains_clinical_records: false
+      contains_identifiers: false
+
+    planned_use:
+      tasks:
+        - "ehr_qa"
+        - "clinical_timeline"
+        - "lab_extraction"
+      role: "training_validation_and_testing"
+
+    review:
+      status: "approved"
+      reviewer: "project_owner"
+      reviewed_at: "2026-07-26"
+      notes: "Generated records are synthetic. Preserve generator version, seed and configuration."
+
+    generation:
+      generator_seed: 20260726
+      population_size: 1000
+      reference_date: "2026-07-26"
+      end_date: "2026-07-26"
+      country: "Nigeria"
+      state: null
+      city: null
+      fhir_version: "R4"
+      bundle_type: "transaction"
+      years_of_history: 0
+      output_directory: "data/raw/synthea/population-1000"

@@ -1,0 +1,1259 @@
+{
+  "schema_version": "1.0.0",
+  "reports": [
+    {
+      "report_id": "synthea-lab-89a0de4c0c4b07f2",
+      "patient_id": "144ccb29-97a7-dd87-6111-51738dfefd27",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-89a0de4c0c4b07f2.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-e2fb593ed36969a1",
+      "patient_id": "144ccb29-97a7-dd87-6111-51738dfefd27",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-e2fb593ed36969a1.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-e836b8eeb810a2bb",
+      "patient_id": "2ffe4a3c-06cc-7c09-2e3e-c30e4b540b71",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-e836b8eeb810a2bb.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-fe8ed6ef3f7a2539",
+      "patient_id": "2ffe4a3c-06cc-7c09-2e3e-c30e4b540b71",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-fe8ed6ef3f7a2539.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-6ac3d1fef7f7fa16",
+      "patient_id": "2ffe4a3c-06cc-7c09-2e3e-c30e4b540b71",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-6ac3d1fef7f7fa16.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-58c2015a0c2ebb08",
+      "patient_id": "2ffe4a3c-06cc-7c09-2e3e-c30e4b540b71",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-58c2015a0c2ebb08.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-3e6598dedc62c226",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-3e6598dedc62c226.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-ff44ceb563857ef3",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-ff44ceb563857ef3.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-04071fb24903ec12",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-04071fb24903ec12.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-311df2a0a5b67eba",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-311df2a0a5b67eba.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-89aa8c3c2281050d",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-89aa8c3c2281050d.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-690392c189ff8cbf",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-690392c189ff8cbf.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-d00b32262dc36cfc",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-d00b32262dc36cfc.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-6fbe13f5b9fea1e2",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-6fbe13f5b9fea1e2.json",
+      "test_count": 7,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-51d4faf985cdb7e5",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-51d4faf985cdb7e5.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-c3b2ff1f53e2cc82",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-c3b2ff1f53e2cc82.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-3202adde9297d247",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-3202adde9297d247.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-2ddbb7a5d6f5c208",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-2ddbb7a5d6f5c208.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-1629a4c715e91a93",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-1629a4c715e91a93.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-9408670cb4c0606f",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-9408670cb4c0606f.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-2b9acb7f296e90d7",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-2b9acb7f296e90d7.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-78f90d41c81c523c",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-78f90d41c81c523c.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-8aa343a2dcc70a21",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-8aa343a2dcc70a21.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-8a8deea86f8bbdde",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-8a8deea86f8bbdde.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-29869a797e200aa1",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-29869a797e200aa1.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-81342d1e0260c228",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-81342d1e0260c228.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-bbfbd1ed27f660d7",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-bbfbd1ed27f660d7.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-aa89717955b202b0",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-aa89717955b202b0.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-73bc3866642bc14e",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-73bc3866642bc14e.json",
+      "test_count": 1,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-f8ebfffcdf842343",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-f8ebfffcdf842343.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-0e33a757ff20c992",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-0e33a757ff20c992.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-98af573a82d39888",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-98af573a82d39888.json",
+      "test_count": 24,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-12918c0d8daa252d",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-12918c0d8daa252d.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-8949aececcb97044",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-8949aececcb97044.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-7e98cea7a648b906",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-7e98cea7a648b906.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-13bb90455e56c1d2",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-13bb90455e56c1d2.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-8700ecb4cd5cb268",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-8700ecb4cd5cb268.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-8b54b3b52a8658c0",
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-8b54b3b52a8658c0.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-8bf8eae3cd63862e",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-8bf8eae3cd63862e.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-84ae71fc30f25348",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-84ae71fc30f25348.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-5e4eb41b7626b963",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-5e4eb41b7626b963.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-069788093ecc5537",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-069788093ecc5537.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-6d247ddd7182d08b",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-6d247ddd7182d08b.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-3fb7e3dcf051ba47",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-3fb7e3dcf051ba47.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-2c40cd048aa4531f",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-2c40cd048aa4531f.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-7e4c9213ec75c2e7",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-7e4c9213ec75c2e7.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-1c9b623b29f88167",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-1c9b623b29f88167.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-5ee9f9fc207b43f1",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-5ee9f9fc207b43f1.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-e1a83fcaa11f4954",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-e1a83fcaa11f4954.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-2a6a4f4fb73d9f5c",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-2a6a4f4fb73d9f5c.json",
+      "test_count": 15,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-90ecc29a6b3ab466",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-90ecc29a6b3ab466.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-83c937447b758b41",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-83c937447b758b41.json",
+      "test_count": 24,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-add6ac5030f2a207",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-add6ac5030f2a207.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-9e0275e28b2df0b1",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-9e0275e28b2df0b1.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-904d6046dce27922",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-904d6046dce27922.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-620ac518de3179b4",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-620ac518de3179b4.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-d9a97c042e3da05d",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-d9a97c042e3da05d.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-089f330d802082fd",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-089f330d802082fd.json",
+      "test_count": 15,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-383cfdd7bc9f7805",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-383cfdd7bc9f7805.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-9e99ecc2b7f9a74c",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-9e99ecc2b7f9a74c.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-2179a2b043dc74dc",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-2179a2b043dc74dc.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-9414cf3077db009f",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-9414cf3077db009f.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-8cb21fb95e757384",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-8cb21fb95e757384.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-6da72f8e5b9aabd6",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-6da72f8e5b9aabd6.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-5cf122c1f6c3e771",
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-5cf122c1f6c3e771.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-6da96ee9defadea0",
+      "patient_id": "57a728f0-a01a-dee1-0e36-250ee67fe395",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-6da96ee9defadea0.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-9005a22be4902dd9",
+      "patient_id": "7583a1a7-0461-16e0-646e-0e784d262958",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-9005a22be4902dd9.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-eb817f614caa21c9",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-eb817f614caa21c9.json",
+      "test_count": 15,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-9757caa2cc48ea89",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-9757caa2cc48ea89.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-5886a4c6cf98d5fa",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-5886a4c6cf98d5fa.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-0bde28b4f3f4d5e5",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-0bde28b4f3f4d5e5.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-cdfbcd5aed2e7cd8",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-cdfbcd5aed2e7cd8.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-adfd9bf4bae37121",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-adfd9bf4bae37121.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-2328390e4b1d31c0",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-2328390e4b1d31c0.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-d668f5ae9bd4deb1",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-d668f5ae9bd4deb1.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-71c47314dfa50806",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-71c47314dfa50806.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-f032e612e0389c24",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-f032e612e0389c24.json",
+      "test_count": 15,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-fa1ad01a20a9960e",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-fa1ad01a20a9960e.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-61acaa4808466c23",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-61acaa4808466c23.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-68da3b649595df71",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-68da3b649595df71.json",
+      "test_count": 7,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-bb276dad967ca985",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-bb276dad967ca985.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-4f3f251583976af2",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-4f3f251583976af2.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-6b16897d66c308e6",
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-6b16897d66c308e6.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-bed1990e9553cd66",
+      "patient_id": "bb5d7c01-8524-755e-5f92-020bbe5f6e08",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-bed1990e9553cd66.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-712ee6275e5bef81",
+      "patient_id": "bb5d7c01-8524-755e-5f92-020bbe5f6e08",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-712ee6275e5bef81.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-cfc517f9a2e47f1f",
+      "patient_id": "bb5d7c01-8524-755e-5f92-020bbe5f6e08",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-cfc517f9a2e47f1f.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-3f93864d1a284f06",
+      "patient_id": "bb5d7c01-8524-755e-5f92-020bbe5f6e08",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-3f93864d1a284f06.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-493e2938fb3f0b71",
+      "patient_id": "bb5d7c01-8524-755e-5f92-020bbe5f6e08",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-493e2938fb3f0b71.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-51a52613fea92fe5",
+      "patient_id": "bb5d7c01-8524-755e-5f92-020bbe5f6e08",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-51a52613fea92fe5.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-d8a295263da5faf0",
+      "patient_id": "bb5d7c01-8524-755e-5f92-020bbe5f6e08",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-d8a295263da5faf0.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-6c9e242d67a0224e",
+      "patient_id": "bb5d7c01-8524-755e-5f92-020bbe5f6e08",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-6c9e242d67a0224e.json",
+      "test_count": 15,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-9774cec3f98c8d64",
+      "patient_id": "bb5d7c01-8524-755e-5f92-020bbe5f6e08",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-9774cec3f98c8d64.json",
+      "test_count": 7,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-7f49dd6a6b1050ed",
+      "patient_id": "bb5d7c01-8524-755e-5f92-020bbe5f6e08",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-7f49dd6a6b1050ed.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-a459ec1cdce44eca",
+      "patient_id": "dcd5127a-6385-0c83-9481-01e12ac04e1a",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-a459ec1cdce44eca.json",
+      "test_count": 15,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-0c06d5172f2fae19",
+      "patient_id": "dcd5127a-6385-0c83-9481-01e12ac04e1a",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-0c06d5172f2fae19.json",
+      "test_count": 7,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-9dbb8d9c51a7c769",
+      "patient_id": "dcd5127a-6385-0c83-9481-01e12ac04e1a",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-9dbb8d9c51a7c769.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-88ac9a089a98484d",
+      "patient_id": "dcd5127a-6385-0c83-9481-01e12ac04e1a",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-88ac9a089a98484d.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-fbb425e1344f8b81",
+      "patient_id": "dcd5127a-6385-0c83-9481-01e12ac04e1a",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-fbb425e1344f8b81.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-74d244cf5fae300c",
+      "patient_id": "dcd5127a-6385-0c83-9481-01e12ac04e1a",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-74d244cf5fae300c.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-6041d432e70eafa2",
+      "patient_id": "dcd5127a-6385-0c83-9481-01e12ac04e1a",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-6041d432e70eafa2.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-939dad77d24d9e7f",
+      "patient_id": "dcd5127a-6385-0c83-9481-01e12ac04e1a",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-939dad77d24d9e7f.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-007ffa07bb9ce23d",
+      "patient_id": "dcd5127a-6385-0c83-9481-01e12ac04e1a",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-007ffa07bb9ce23d.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-a7eb32e14bdc597e",
+      "patient_id": "dcd5127a-6385-0c83-9481-01e12ac04e1a",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-a7eb32e14bdc597e.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-3e241782bd550275",
+      "patient_id": "dcd5127a-6385-0c83-9481-01e12ac04e1a",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-3e241782bd550275.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-593540fbf2af6897",
+      "patient_id": "dcd5127a-6385-0c83-9481-01e12ac04e1a",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-593540fbf2af6897.json",
+      "test_count": 4,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-7da63ffac6f4c4a3",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-7da63ffac6f4c4a3.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-5d06ff460769b925",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-5d06ff460769b925.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-28e0f54255e65e8a",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-28e0f54255e65e8a.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-145becfa547ee11d",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-145becfa547ee11d.json",
+      "test_count": 7,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-2f29f163b0e2090d",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-2f29f163b0e2090d.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-9e85c0ba4cb05b43",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-9e85c0ba4cb05b43.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-30088bd9fd4f4062",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-30088bd9fd4f4062.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-7ffc11a6f81806a3",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-7ffc11a6f81806a3.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-23a7996a410fc477",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-23a7996a410fc477.json",
+      "test_count": 24,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-77c0a0ddd287b3c1",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-77c0a0ddd287b3c1.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-cfaba0dcef8eb0b0",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-cfaba0dcef8eb0b0.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-6f3622645ac2954b",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-6f3622645ac2954b.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-7ad77899b0831f83",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-7ad77899b0831f83.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-5572364a304ec60e",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-5572364a304ec60e.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-c372b15b07293516",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-c372b15b07293516.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-2f075c467754f5ea",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-2f075c467754f5ea.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-2cb9adcde5f0b196",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-2cb9adcde5f0b196.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-4fe1add38f491924",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-4fe1add38f491924.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-200b467704922683",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-200b467704922683.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-0aead8067b1b81bc",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-0aead8067b1b81bc.json",
+      "test_count": 24,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-64ef831bf3179230",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-64ef831bf3179230.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-156c6da8808d3dcd",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-156c6da8808d3dcd.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-69826c0de988ed3f",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-69826c0de988ed3f.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-34eebccb29af4a02",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-34eebccb29af4a02.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-bbba83457fbd43b4",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-bbba83457fbd43b4.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-e5e3b88a4afcf5ae",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-e5e3b88a4afcf5ae.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-4f29bb157a202d93",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-4f29bb157a202d93.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-95456b1e035297ef",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-95456b1e035297ef.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-324dd5584874e1ff",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-324dd5584874e1ff.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-495c837f422d3765",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-495c837f422d3765.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-8a358b05c328e7dc",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-8a358b05c328e7dc.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-97e71097bcece525",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-97e71097bcece525.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-1a2ef533fc4339de",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-1a2ef533fc4339de.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-4ce3445a20606cd1",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-4ce3445a20606cd1.json",
+      "test_count": 1,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-30747fa0f3818269",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-30747fa0f3818269.json",
+      "test_count": 24,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-0483f7a9f121d259",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-0483f7a9f121d259.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-f8483e584e0270d3",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-f8483e584e0270d3.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-bd0479214c019bc5",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-bd0479214c019bc5.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-b44bb34e00e79bb8",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-b44bb34e00e79bb8.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-2784ab36ddd049c4",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-2784ab36ddd049c4.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-bde8d0d84ee0e19d",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-bde8d0d84ee0e19d.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-3a59658670a53dbf",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-3a59658670a53dbf.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-4df8a00428403215",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-4df8a00428403215.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-5aae5b2b29f5d93e",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-5aae5b2b29f5d93e.json",
+      "test_count": 20,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-96eda5e12f4ea5e0",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-96eda5e12f4ea5e0.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-96db22a25e266a3e",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-96db22a25e266a3e.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-97ccdbdba95ffc1b",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-97ccdbdba95ffc1b.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-90b798ba8e9e79d3",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-90b798ba8e9e79d3.json",
+      "test_count": 40,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-1855d03a3f0b72a3",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-1855d03a3f0b72a3.json",
+      "test_count": 13,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-4d91dd1f769fbd2a",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-4d91dd1f769fbd2a.json",
+      "test_count": 11,
+      "grouping_method": "encounter_and_date"
+    },
+    {
+      "report_id": "synthea-lab-22a57c37c12c5948",
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "split": "train",
+      "canonical_path": "data/processed/labs/canonical/smoke-10/train/synthea-lab-22a57c37c12c5948.json",
+      "test_count": 9,
+      "grouping_method": "encounter_and_date"
+    }
+  ],
+  "counts": {
+    "train": 156,
+    "validation": 0,
+    "test": 0
+  },
+  "rejected_count": 3294
+}

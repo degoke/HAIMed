@@ -1,0 +1,13 @@
+{
+  "repository": "qiaojin/PubMedQA",
+  "configuration": "pqa_labeled",
+  "revision": "9001f2853fb87cab8d220904e0de81ac6973b318",
+  "downloaded_at": "2026-07-26T12:27:16.267358+00:00",
+  "output_path": "data/raw/pubmedqa/labeled-9001f2853fb87cab8d220904e0de81ac6973b318",
+  "splits": {
+    "train": {
+      "rows": 1000,
+      "fingerprint": "4d3b267f850a2785"
+    }
+  }
+}

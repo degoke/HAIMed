@@ -1,0 +1,8 @@
+{
+  "dataset_id": "ct_rate",
+  "repository": "ibrahimhamamci/CT-RATE",
+  "resolved_revision": "deeca4d89e9f978d4d1bccd88a55071ddbb146bb",
+  "resolved_at": "2026-07-27T20:50:27.369478+00:00",
+  "gated": "auto",
+  "private": false
+}

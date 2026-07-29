@@ -1,0 +1,165 @@
+{
+  "patients": [
+    {
+      "patient_id": "144ccb29-97a7-dd87-6111-51738dfefd27",
+      "bundle_path": "data/raw/synthea/smoke-10/fhir/144ccb29-97a7-dd87-6111-51738dfefd27.json",
+      "context_path": "data/processed/fhir/contexts/smoke-10/144ccb29-97a7-dd87-6111-51738dfefd27.json",
+      "timeline_path": "data/processed/fhir/timelines/smoke-10/144ccb29-97a7-dd87-6111-51738dfefd27.txt",
+      "counts": {
+        "conditions": 10,
+        "medications": 3,
+        "allergies": 0,
+        "encounters": 22,
+        "observations": 187,
+        "procedures": 15,
+        "diagnostic_reports": 24,
+        "care_plans": 1
+      }
+    },
+    {
+      "patient_id": "2ffe4a3c-06cc-7c09-2e3e-c30e4b540b71",
+      "bundle_path": "data/raw/synthea/smoke-10/fhir/2ffe4a3c-06cc-7c09-2e3e-c30e4b540b71.json",
+      "context_path": "data/processed/fhir/contexts/smoke-10/2ffe4a3c-06cc-7c09-2e3e-c30e4b540b71.json",
+      "timeline_path": "data/processed/fhir/timelines/smoke-10/2ffe4a3c-06cc-7c09-2e3e-c30e4b540b71.txt",
+      "counts": {
+        "conditions": 36,
+        "medications": 9,
+        "allergies": 0,
+        "encounters": 62,
+        "observations": 345,
+        "procedures": 91,
+        "diagnostic_reports": 80,
+        "care_plans": 3
+      }
+    },
+    {
+      "patient_id": "41586219-2737-4c29-1b06-2d724219f625",
+      "bundle_path": "data/raw/synthea/smoke-10/fhir/41586219-2737-4c29-1b06-2d724219f625.json",
+      "context_path": "data/processed/fhir/contexts/smoke-10/41586219-2737-4c29-1b06-2d724219f625.json",
+      "timeline_path": "data/processed/fhir/timelines/smoke-10/41586219-2737-4c29-1b06-2d724219f625.txt",
+      "counts": {
+        "conditions": 97,
+        "medications": 24,
+        "allergies": 0,
+        "encounters": 116,
+        "observations": 989,
+        "procedures": 263,
+        "diagnostic_reports": 234,
+        "care_plans": 7
+      }
+    },
+    {
+      "patient_id": "54e80282-d020-53c2-0c93-5236ded9b8f7",
+      "bundle_path": "data/raw/synthea/smoke-10/fhir/54e80282-d020-53c2-0c93-5236ded9b8f7.json",
+      "context_path": "data/processed/fhir/contexts/smoke-10/54e80282-d020-53c2-0c93-5236ded9b8f7.json",
+      "timeline_path": "data/processed/fhir/timelines/smoke-10/54e80282-d020-53c2-0c93-5236ded9b8f7.txt",
+      "counts": {
+        "conditions": 103,
+        "medications": 10,
+        "allergies": 0,
+        "encounters": 112,
+        "observations": 933,
+        "procedures": 307,
+        "diagnostic_reports": 228,
+        "care_plans": 7
+      }
+    },
+    {
+      "patient_id": "57a728f0-a01a-dee1-0e36-250ee67fe395",
+      "bundle_path": "data/raw/synthea/smoke-10/fhir/57a728f0-a01a-dee1-0e36-250ee67fe395.json",
+      "context_path": "data/processed/fhir/contexts/smoke-10/57a728f0-a01a-dee1-0e36-250ee67fe395.json",
+      "timeline_path": "data/processed/fhir/timelines/smoke-10/57a728f0-a01a-dee1-0e36-250ee67fe395.txt",
+      "counts": {
+        "conditions": 1,
+        "medications": 0,
+        "allergies": 0,
+        "encounters": 2,
+        "observations": 31,
+        "procedures": 0,
+        "diagnostic_reports": 3,
+        "care_plans": 0
+      }
+    },
+    {
+      "patient_id": "7583a1a7-0461-16e0-646e-0e784d262958",
+      "bundle_path": "data/raw/synthea/smoke-10/fhir/7583a1a7-0461-16e0-646e-0e784d262958.json",
+      "context_path": "data/processed/fhir/contexts/smoke-10/7583a1a7-0461-16e0-646e-0e784d262958.json",
+      "timeline_path": "data/processed/fhir/timelines/smoke-10/7583a1a7-0461-16e0-646e-0e784d262958.txt",
+      "counts": {
+        "conditions": 14,
+        "medications": 4,
+        "allergies": 0,
+        "encounters": 20,
+        "observations": 186,
+        "procedures": 9,
+        "diagnostic_reports": 23,
+        "care_plans": 4
+      }
+    },
+    {
+      "patient_id": "b008c6f9-257f-ee87-e0d6-63d8f2584b75",
+      "bundle_path": "data/raw/synthea/smoke-10/fhir/b008c6f9-257f-ee87-e0d6-63d8f2584b75.json",
+      "context_path": "data/processed/fhir/contexts/smoke-10/b008c6f9-257f-ee87-e0d6-63d8f2584b75.json",
+      "timeline_path": "data/processed/fhir/timelines/smoke-10/b008c6f9-257f-ee87-e0d6-63d8f2584b75.txt",
+      "counts": {
+        "conditions": 125,
+        "medications": 41,
+        "allergies": 0,
+        "encounters": 170,
+        "observations": 817,
+        "procedures": 470,
+        "diagnostic_reports": 264,
+        "care_plans": 15
+      }
+    },
+    {
+      "patient_id": "bb5d7c01-8524-755e-5f92-020bbe5f6e08",
+      "bundle_path": "data/raw/synthea/smoke-10/fhir/bb5d7c01-8524-755e-5f92-020bbe5f6e08.json",
+      "context_path": "data/processed/fhir/contexts/smoke-10/bb5d7c01-8524-755e-5f92-020bbe5f6e08.json",
+      "timeline_path": "data/processed/fhir/timelines/smoke-10/bb5d7c01-8524-755e-5f92-020bbe5f6e08.txt",
+      "counts": {
+        "conditions": 63,
+        "medications": 12,
+        "allergies": 0,
+        "encounters": 111,
+        "observations": 501,
+        "procedures": 282,
+        "diagnostic_reports": 152,
+        "care_plans": 8
+      }
+    },
+    {
+      "patient_id": "dcd5127a-6385-0c83-9481-01e12ac04e1a",
+      "bundle_path": "data/raw/synthea/smoke-10/fhir/dcd5127a-6385-0c83-9481-01e12ac04e1a.json",
+      "context_path": "data/processed/fhir/contexts/smoke-10/dcd5127a-6385-0c83-9481-01e12ac04e1a.json",
+      "timeline_path": "data/processed/fhir/timelines/smoke-10/dcd5127a-6385-0c83-9481-01e12ac04e1a.txt",
+      "counts": {
+        "conditions": 86,
+        "medications": 19,
+        "allergies": 0,
+        "encounters": 152,
+        "observations": 586,
+        "procedures": 368,
+        "diagnostic_reports": 199,
+        "care_plans": 10
+      }
+    },
+    {
+      "patient_id": "f54bb3f5-96f3-57aa-5598-62fffa7d83ed",
+      "bundle_path": "data/raw/synthea/smoke-10/fhir/f54bb3f5-96f3-57aa-5598-62fffa7d83ed.json",
+      "context_path": "data/processed/fhir/contexts/smoke-10/f54bb3f5-96f3-57aa-5598-62fffa7d83ed.json",
+      "timeline_path": "data/processed/fhir/timelines/smoke-10/f54bb3f5-96f3-57aa-5598-62fffa7d83ed.txt",
+      "counts": {
+        "conditions": 153,
+        "medications": 55,
+        "allergies": 0,
+        "encounters": 264,
+        "observations": 1491,
+        "procedures": 831,
+        "diagnostic_reports": 452,
+        "care_plans": 20
+      }
+    }
+  ],
+  "rejected": []
+}

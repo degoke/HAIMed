@@ -1,0 +1,81 @@
+{
+  "dataset_id": "ct_rate",
+  "repository": "ibrahimhamamci/CT-RATE",
+  "revision": "deeca4d89e9f978d4d1bccd88a55071ddbb146bb",
+  "downloaded_at": "2026-07-28T13:16:07.939764+00:00",
+  "file_count": 12,
+  "files": [
+    {
+      "repository_path": "dataset/metadata/no_chest_train.txt",
+      "local_path": "/Users/mac/dev/Goke/haimed/data/raw/ct-rate/repository-metadata/dataset/metadata/no_chest_train.txt",
+      "size_bytes": 40027,
+      "sha256": "6d13a54fd8a5ef61434fae4e57f57d6fd5fbf2f973312bd0db7692ac8e639d64"
+    },
+    {
+      "repository_path": "dataset/metadata/no_chest_valid.txt",
+      "local_path": "/Users/mac/dev/Goke/haimed/data/raw/ct-rate/repository-metadata/dataset/metadata/no_chest_valid.txt",
+      "size_bytes": 1831,
+      "sha256": "07d3e3ddbb1588a8288050d470b977ef12f472842f433fa38b12f5082f74eca4"
+    },
+    {
+      "repository_path": "dataset/metadata/train_metadata.csv",
+      "local_path": "/Users/mac/dev/Goke/haimed/data/raw/ct-rate/repository-metadata/dataset/metadata/train_metadata.csv",
+      "size_bytes": 14922140,
+      "sha256": "575cff9e5dcefba21cda10b6e54f685370b1f00347c68a28eac55ff9544c082c"
+    },
+    {
+      "repository_path": "dataset/metadata/validation_metadata.csv",
+      "local_path": "/Users/mac/dev/Goke/haimed/data/raw/ct-rate/repository-metadata/dataset/metadata/validation_metadata.csv",
+      "size_bytes": 948083,
+      "sha256": "7ae04aaf59e946f8805c940697820f8fd97b56b9634cadd725269b3f6ed9cae1"
+    },
+    {
+      "repository_path": "dataset/multi_abnormality_labels/train_predicted_labels.csv",
+      "local_path": "/Users/mac/dev/Goke/haimed/data/raw/ct-rate/repository-metadata/dataset/multi_abnormality_labels/train_predicted_labels.csv",
+      "size_bytes": 2755808,
+      "sha256": "589a14d5feaa87590b1d1174a7ac86a79bb5162bbb311549d44618e2dfde59ea"
+    },
+    {
+      "repository_path": "dataset/multi_abnormality_labels/valid_predicted_labels.csv",
+      "local_path": "/Users/mac/dev/Goke/haimed/data/raw/ct-rate/repository-metadata/dataset/multi_abnormality_labels/valid_predicted_labels.csv",
+      "size_bytes": 174015,
+      "sha256": "2356c549da0398dd8bc8d8b007fc78c5c4e489d8b54049b8bbc122a11d429b22"
+    },
+    {
+      "repository_path": "dataset/ts_seg/ts_lung_nodules/train_metadata.csv",
+      "local_path": "/Users/mac/dev/Goke/haimed/data/raw/ct-rate/repository-metadata/dataset/ts_seg/ts_lung_nodules/train_metadata.csv",
+      "size_bytes": 9744235,
+      "sha256": "ecf0cbf295fb4a1b60ddf78bf36c80d4cb32dd93e368f6af259bc1625beef261"
+    },
+    {
+      "repository_path": "dataset/ts_seg/ts_lung_nodules/valid_metadata.csv",
+      "local_path": "/Users/mac/dev/Goke/haimed/data/raw/ct-rate/repository-metadata/dataset/ts_seg/ts_lung_nodules/valid_metadata.csv",
+      "size_bytes": 742653,
+      "sha256": "e92562f7bb2404cf909e0c43b4035e29932f08a6da8cda44a3685ab6ccd884e9"
+    },
+    {
+      "repository_path": "dataset/ts_seg/ts_pleural_pericard_effusion/train_metadata_pericardial_effusion.csv",
+      "local_path": "/Users/mac/dev/Goke/haimed/data/raw/ct-rate/repository-metadata/dataset/ts_seg/ts_pleural_pericard_effusion/train_metadata_pericardial_effusion.csv",
+      "size_bytes": 9487135,
+      "sha256": "9e4bce50aabc5674825019d6a07639a272ce5dcdc2a7d119bd52e15c1f7b1f25"
+    },
+    {
+      "repository_path": "dataset/ts_seg/ts_pleural_pericard_effusion/train_metadata_pleural_effusion.csv",
+      "local_path": "/Users/mac/dev/Goke/haimed/data/raw/ct-rate/repository-metadata/dataset/ts_seg/ts_pleural_pericard_effusion/train_metadata_pleural_effusion.csv",
+      "size_bytes": 2481196,
+      "sha256": "6a5e4afa7f2b6f90680aa0d18d27ca5164d65f1533bfb578a119baf10b2f201d"
+    },
+    {
+      "repository_path": "dataset/ts_seg/ts_pleural_pericard_effusion/valid_metadata_pericardial_effusion.csv",
+      "local_path": "/Users/mac/dev/Goke/haimed/data/raw/ct-rate/repository-metadata/dataset/ts_seg/ts_pleural_pericard_effusion/valid_metadata_pericardial_effusion.csv",
+      "size_bytes": 605220,
+      "sha256": "e323f9348e424cef9c9e4e02a6e8835c5fd19218baf2e141edadefd8d92e155f"
+    },
+    {
+      "repository_path": "dataset/ts_seg/ts_pleural_pericard_effusion/valid_metadata_pleural_effusion.csv",
+      "local_path": "/Users/mac/dev/Goke/haimed/data/raw/ct-rate/repository-metadata/dataset/ts_seg/ts_pleural_pericard_effusion/valid_metadata_pleural_effusion.csv",
+      "size_bytes": 164614,
+      "sha256": "66ef7a44705bff5813c2eda8f908aa5ab9735c4352929462997128ec25066de1"
+    }
+  ]
+}

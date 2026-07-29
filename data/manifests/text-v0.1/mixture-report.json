@@ -1,0 +1,11 @@
+{
+  "dataset_version": "text-v0.1",
+  "seed": 20260725,
+  "train_examples": 5676,
+  "validation_examples": 150,
+  "test_examples": 150,
+  "train_sources": {
+    "medmcqa": 4976,
+    "pubmedqa_expert": 700
+  }
+}
